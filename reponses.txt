@@ -1,0 +1,11 @@
+Question 1 : Pourquoi utiliser [id].tsx ?
+
+Réponse : Le fichier [id].tsx permet d'afficher les détails de chaque service selon son identifiant, sans créer un fichier différent pour chaque service.
+
+Question 2 : Pourquoi ne pas mettre le détail dans les onglets (Tabs) ?
+
+Réponse : Le détail est un écran secondaire. Il s'ouvre à partir de la liste des services et permet de revenir facilement à cette liste.
+
+Question 3 : La navigation fonctionne-t-elle sans Internet ?
+
+Réponse : Oui, car les données des services sont stockées localement dans le projet. L'application n'a pas besoin d'une API ou d'une connexion Internet pour afficher les services.
